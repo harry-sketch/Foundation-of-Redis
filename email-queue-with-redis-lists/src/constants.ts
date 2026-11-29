@@ -1,1 +1,1 @@
-export const EMAILS_QUEUE = "emails:queue";
+export const QUEUE_KEY = "queue:emails";
