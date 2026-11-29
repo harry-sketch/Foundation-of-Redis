@@ -1,0 +1,14 @@
+{
+  "name": ".",
+  "module": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "bun ./src/index.js"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  }
+}
