@@ -1,0 +1,25 @@
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: redis_learning
+    ports:
+      - 6379:6379
+    command: ["redis-server","--appendonly","yes"]
+    volumes:
+      - redis-data:/data
+
+  mongo:
+    image: mongo:7
+    container_name: redis_mongo_learning
+    ports:
+      - 27027:27027
+    environment:
+      MONGO_DBINIT_DATABASE: harsh_db
+    volumes:
+      - mongo-data:/data/db
+
+
+
+volumes:
+  redis-data:
+  mongo-data:
