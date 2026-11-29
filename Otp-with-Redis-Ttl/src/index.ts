@@ -20,7 +20,7 @@ const main = async () => {
 
     await redis.set(otpKey, otp, "EX", 30);
 
-    res.status(400).json({ message: "Otp sent", otp });
+    res.json({ message: "Otp sent", otp });
   });
 
   app.post("/otp/verify", async (req, res) => {
@@ -35,7 +35,7 @@ const main = async () => {
     }
 
     if (!otp) {
-      return res.status(400).json({ message: "Please enter a valid otp" });
+      return res.status(200).json({ message: "Please enter a valid otp" });
     }
 
     const otpKey = getOptKey(phone);
