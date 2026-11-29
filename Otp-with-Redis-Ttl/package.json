@@ -1,0 +1,22 @@
+{
+  "name": ".",
+  "module": ".",
+  "type": "module",
+  "scripts": {
+    "typecheck": "bun check",
+    "dev": "bun ./src/index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/cors": "^2.8.19"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "ioredis": "^6.1.0"
+  }
+}
